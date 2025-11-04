@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Center</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Knowledge Center</h1>
+        <div class="form-container">
+            <h2>Add New SOP</h2>
+            <form id="sop-form">
+                <input type="text" id="title" placeholder="Title" required>
+                <textarea id="details" placeholder="Details" required></textarea>
+                <input type="text" id="department" placeholder="Department" required>
+                <button type="submit">Add SOP</button>
+            </form>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search...">
+            <select id="filter">
+                <option value="">Filter by Department</option>
+            </select>
+        </div>
+        <div id="sop-list" class="sop-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
